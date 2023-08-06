@@ -1,4 +1,3 @@
-
 1. 프롬프트 엔지니어링 모범 사례
 
 - 프롬프트 엔지니어링은 응답이 실제로 보고 싶었던 응답이 되도록 프롬프트를 디자인하는 방법에 관한 것입니다.
@@ -13,7 +12,7 @@
 안전성 향상을 위해 생성 작업을 분류 작업으로 전환
 ```
 
-a. 간결하게
+  a. 간결하게
 
 - 불필요하게 장황함
 ```
@@ -27,7 +26,7 @@ prompt = "Suggest a name for a flower shop that sells bouquets of dried flowers"
 
 
 
-b. 구체적이고 잘 정의
+  b. 구체적이고 잘 정의
 
 - 너무 일반적입니다.
 ```
@@ -39,7 +38,7 @@ prompt = "Generate a list of ways that makes Earth unique compared to other plan
 ```
 
 
-c. 한 번에 하나의 작업을 요청
+  c. 한 번에 하나의 작업을 요청
 
 - 두가지 질문을 한번에 수행
 ```
@@ -53,10 +52,10 @@ or
 prompt = "Why is the sky blue?"
 ```
 
-d. 예시를 포함하여 응답 품질 개선
+  d. 예시를 포함하여 응답 품질 개선
 
 
-e.안전성 향상을 위해 생성 작업을 분류 작업으로 전환
+  e.안전성 향상을 위해 생성 작업을 분류 작업으로 전환
 
 2. 환각을 주의!
 
@@ -94,7 +93,7 @@ c) learn Fortran
 - Another way to improve response quality is to add examples in your prompt. The LLM learns in-context from the examples on how to respond. Typically, one to five examples (shots) are enough to improve the quality of responses. Including too many examples can cause the model to over-fit the data and reduce the quality of responses.
 - Similar to classical model training, the quality and distribution of the examples is very important. Pick examples that are representative of the scenarios that you need the model to learn, and keep the distribution of the examples (e.g. number of examples per class in the case of classification) aligned with your actual distribution.
 
-a. 제로샷 프롬프트
+  a. 제로샷 프롬프트
 - 다음은 프롬프트 자체 내에서 LLM에 어떤 예제도 제공하지 않는 제로 샷 프롬프트의 예입니다.
 ```
 prompt = """Decide whether a Tweet's sentiment is positive, neutral, or negative.
@@ -104,7 +103,7 @@ Sentiment:
 """
 ```
 
-b. 원샷 프롬프트
+  b. 원샷 프롬프트
 - 다음은 프롬프트 내에서 LLM에 한 가지 예를 제공하여 원하는 응답 유형에 대한 지침을 제공하는 일회성 프롬프트의 예입니다.
 ```
 prompt = """Decide whether a Tweet's sentiment is positive, neutral, or negative.
@@ -117,7 +116,7 @@ Sentiment:
 """
 ```
 
-c. 몇 발(Few-shots)의 프롬프트
+  c. 몇 발(Few-shots)의 프롬프트
 - 다음은 프롬프트 내에서 LLM에 한 가지 예를 제공하여 원하는 응답 유형에 대한 몇 가지 지침을 제공하는 몇 번의 프롬프트 프롬프트의 예입니다.
 ```
 prompt = """Decide whether a Tweet's sentiment is positive, neutral, or negative.
@@ -133,5 +132,5 @@ Sentiment:
 """
 ```
 
-z. 제로샷, 원샷, 퓨샷 프롬프팅 방법 중 선택
+  z. 제로샷, 원샷, 퓨샷 프롬프팅 방법 중 선택
 - 사용할 프롬프트 기술은 전적으로 목표에 따라 다릅니다. 제로 샷 프롬프트는 더 개방적이며 창의적인 답변을 제공할 수 있는 반면, 원샷 및 퓨샷 프롬프트는 모델의 행동 방식을 가르쳐 제공된 예와 일치하는 보다 예측 가능한 답변을 얻을 수 있습니다.
